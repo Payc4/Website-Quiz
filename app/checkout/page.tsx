@@ -119,7 +119,7 @@ function Summary({
 }
 
 export default function CheckoutPage() {
-  const [gender, setGender] = useState<"male" | "female">("female"); // default
+  const [gender, setGender] = useState<"male" | "female">("female");
 
   useEffect(() => {
     const savedGender = localStorage.getItem("gender");
